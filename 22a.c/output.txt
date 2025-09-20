@@ -1,0 +1,15 @@
+Parent process writing. PID = 8384
+Child process writing. PID = 8388
+Parent process writing. PID = 8466
+Child process writing. PID = 8467
+Parent process writing. PID = 8515
+Child process writing. PID = 8516
+Parent [8892]: Hello
+Child [8896]: world
+Parent [9051]: hello world
+Parent [9201]: hello world
+Child [9202]: done
+Parent [9325] wrote: Hi I'm Mohit
+Child [9329] received: Hi I'm Mohit
+Parent [9410] wrote: Hi I'm Mohit
+Child [9411] received: Hi I'm Mohit

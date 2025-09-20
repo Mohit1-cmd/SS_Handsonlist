@@ -1,0 +1,5 @@
+Im Mohit Khapekar MT2025074
+Original FD
+dup() FD
+dup2() FD
+fcntl() FD
